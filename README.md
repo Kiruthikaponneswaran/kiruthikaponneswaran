@@ -3,7 +3,7 @@
 <p align="center">🚀 Welcome to my GitHub profile! I'm a Full-Stack Web Developer passionate about creating interactive web applications and dynamic websites.</p>
 
 <p align="center">📫 Get in touch:</p> 
-<p align="center">mailto:kiruthikaponneswaran410@gmail.com</p>
+<p align="center">mailto:kiruthikaponneswaran170@gmail.com</p>
 
 <p align="center">🔗 Explore my repositories to discover more about my work and projects.🛠️</p>
 
